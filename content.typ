@@ -305,7 +305,7 @@
 
   - Gini-Index: $"Gini"(S) = 1 - sum p_i^2$
 
-  #image("plots/entscheidungsbaum.png", width: 100%)
+  // #image("plots/entscheidungsbaum.png", width: 100%)
 ]
 
 #let pca = content-block(title: [Pricipal Component Analysis(PCA)], color: orange)[

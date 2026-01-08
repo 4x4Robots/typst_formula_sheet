@@ -46,7 +46,7 @@ Big thanks for providing a solid foundation with modular layouts!
 3. **Compile the document**:
 
 ```bash
-typst compile main.typ
+typst compile --font-path fonts main.typ
 ```
 
 Or use the Typst web app by uploading the files.
